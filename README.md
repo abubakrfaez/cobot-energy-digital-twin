@@ -74,7 +74,7 @@ code/
 data/           recordings, data set and candidates, see data/README.md
 models/         robot description, calibrated parameters, network weights
 results/        published tables and figures
-docs/           origin of every script, safety checks, known differences from the text
+docs/           origin of every script, what was changed and what was checked
 dissertation/   the dissertation
 ```
 
