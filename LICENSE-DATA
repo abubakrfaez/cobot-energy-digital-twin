@@ -1,0 +1,23 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Abubakr Al-Ghurazi
+
+This licence covers
+  - all files in data/ and in the two data archives of the Release page
+  - the trained network and the calibrated parameters in models/
+    (nn_*_FINAL.*, calibration/)
+  - the tables and figures in results/
+
+You may share and adapt this material for any purpose, also commercially, if you
+give appropriate credit, link to the licence and state which changes you made.
+
+Full text of the licence: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+Suggested credit:
+  Abubakr Al-Ghurazi, data of the MSc dissertation "A Calibrated Grey-Box Offline
+  Digital Twin for Energy-Optimal Trajectory Selection", Aston University, 2026.
+
+Not covered: the code (MIT licence, file LICENSE), the robot description
+models/gen3_2f85.urdf (file THIRD_PARTY_NOTICES.md) and the dissertation in
+dissertation/ (copyright of the author).

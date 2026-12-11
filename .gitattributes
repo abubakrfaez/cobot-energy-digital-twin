@@ -1,0 +1,11 @@
+# keep data and results byte-identical on every system (data/checksums_sha256.txt)
+data/** -text
+models/** -text
+results/** -text
+*.xz binary
+*.pt binary
+*.pkl binary
+*.png binary
+*.pdf binary
+*.py text eol=lf
+*.md text eol=lf

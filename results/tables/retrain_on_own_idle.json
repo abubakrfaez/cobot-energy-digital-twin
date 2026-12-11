@@ -1,0 +1,14 @@
+{
+ "constant_32p6": {
+  "test_rmse_J": 8.245748519897461,
+  "test_r2": 0.9025833010673523,
+  "mean_baseline_rmse_J": 26.458955764770508,
+  "improvement_pct": 68.83570098876953
+ },
+ "own_idle": {
+  "test_rmse_J": 11.299509048461914,
+  "test_r2": 0.5959512591362,
+  "mean_baseline_rmse_J": 17.803117752075195,
+  "improvement_pct": 36.53072738647461
+ }
+}

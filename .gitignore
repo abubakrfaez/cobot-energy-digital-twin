@@ -1,0 +1,22 @@
+# output of repeated runs
+rerun/
+
+# raw recordings, they belong to the Release page (data/README.md)
+data/training/*.csv.xz
+data/training/plans/
+data/calibration/*.csv.xz
+!data/calibration/validation_traj.csv.xz
+data/calibration/plans/
+*.tar
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# system and editors
+.DS_Store
+.vscode/
+.idea/

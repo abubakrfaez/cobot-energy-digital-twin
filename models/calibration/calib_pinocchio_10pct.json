@@ -1,0 +1,120 @@
+{
+  "bound_pct": 10,
+  "rmse_train": 0.7339922291821926,
+  "rmse_validation": 0.7148296808136588,
+  "masses_hit_bound": 7,
+  "time_sec": 1575.6058111190796,
+  "opt_status": 2,
+  "n_calib_files": 29,
+  "calib_files": [
+    "calib_traj_1.csv",
+    "calib_traj_2.csv",
+    "calib_traj_3.csv",
+    "calib_traj_4.csv",
+    "calib_traj_5.csv",
+    "calib_traj_6.csv",
+    "calib_traj_7.csv",
+    "calib_traj_8.csv",
+    "calib_traj_9.csv",
+    "calib_traj_10.csv",
+    "calib_traj_11.csv",
+    "calib_traj_12.csv",
+    "calib_traj_13.csv",
+    "calib_traj_14.csv",
+    "calib_traj_15.csv",
+    "calib_traj_16.csv",
+    "calib_traj_17.csv",
+    "calib_traj_18.csv",
+    "calib_traj_19.csv",
+    "calib_traj_20.csv",
+    "medium_traj_1.csv",
+    "medium_traj_2.csv",
+    "medium_traj_3.csv",
+    "medium_traj_4.csv",
+    "medium_traj_5.csv",
+    "medium_traj_6.csv",
+    "medium_traj_7.csv",
+    "fast_traj_1.csv",
+    "fast_traj_2.csv"
+  ],
+  "arrays": {
+    "mass": [
+      1.2395700000000003,
+      1.0472400000000002,
+      1.0472400000000002,
+      0.8371800000000001,
+      0.6102900000000001,
+      0.6102900000000001,
+      1.4392817730000005
+    ],
+    "Fv": [
+      0.3316154889728095,
+      0.2367531244664494,
+      0.2026405833398807,
+      4.377461802786267e-10,
+      0.5260201277178927,
+      0.6600921277894125,
+      0.30361252692905444
+    ],
+    "Fc": [
+      0.31885999530591713,
+      0.18248537327437792,
+      0.2544161276737699,
+      0.16083763346831687,
+      0.16002636039483628,
+      0.20867008110805949,
+      0.16404979272433443
+    ]
+  },
+  "joints": [
+    {
+      "joint_id": 1,
+      "link_name": "gen3_shoulder_link",
+      "mass": 1.2395700000000003,
+      "Fv": 0.3316154889728095,
+      "Fc": 0.31885999530591713
+    },
+    {
+      "joint_id": 2,
+      "link_name": "gen3_half_arm_1_link",
+      "mass": 1.0472400000000002,
+      "Fv": 0.2367531244664494,
+      "Fc": 0.18248537327437792
+    },
+    {
+      "joint_id": 3,
+      "link_name": "gen3_half_arm_2_link",
+      "mass": 1.0472400000000002,
+      "Fv": 0.2026405833398807,
+      "Fc": 0.2544161276737699
+    },
+    {
+      "joint_id": 4,
+      "link_name": "gen3_forearm_link",
+      "mass": 0.8371800000000001,
+      "Fv": 4.377461802786267e-10,
+      "Fc": 0.16083763346831687
+    },
+    {
+      "joint_id": 5,
+      "link_name": "gen3_spherical_wrist_1_link",
+      "mass": 0.6102900000000001,
+      "Fv": 0.5260201277178927,
+      "Fc": 0.16002636039483628
+    },
+    {
+      "joint_id": 6,
+      "link_name": "gen3_spherical_wrist_2_link",
+      "mass": 0.6102900000000001,
+      "Fv": 0.6600921277894125,
+      "Fc": 0.20867008110805949
+    },
+    {
+      "joint_id": 7,
+      "link_name": "gen3_bracelet_link",
+      "mass": 1.4392817730000005,
+      "Fv": 0.30361252692905444,
+      "Fc": 0.16404979272433443
+    }
+  ]
+}

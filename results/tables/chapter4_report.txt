@@ -1,0 +1,38 @@
+recordings: 41 (fixed pool 24, free pool 17)
+
+SECTION 4.2  ranking of the executed pairs
+  pairs ordered correctly: 30 of 30 (22 distinct physical pairs)
+  best-to-worst gap, white-box, fixed pool: mean 71.7 J (61.9 to 92.2)
+  best-to-worst gap, white-box, free pool: mean 619.8 J (477.1 to 704.8)
+
+SECTION 4.3  mean absolute error (%)
+  fixed pool: white 2.7, full 3.4
+  free  pool: greedy 13.0, white 3.6, full 6.7
+  white over-predicts by 4.9 J on average and in 29 of 41 runs
+  full over-predicts by 18.6 J on average and in 38 of 41 runs
+  trajectories where the residual improves the prediction: fixed 1 of 4, free 0 of 11
+
+SECTION 4.4  idle share of the measured energy (%)
+  fixed pool: own idle power 89.1, constant 32.6 W 81.7
+  free  pool: own idle power 89.8, constant 32.6 W 84.8
+
+SECTION 4.5  best-to-worst energy range (% of the worst)
+  fixed pool: mean 17.9 (13 to 20)
+  free  pool: mean 77.2 (71 to 86)
+  T1 free pool: white-box 170.0 J at 4.63 s, time-only 178.8 J at 4.42 s, saving 4.9 %
+  free pool, energy against duration: Pearson 0.999, 4 adjacent inversions, 2.7 to 25.0 s
+
+SECTION 4.6.2  detailed task T6 (T11 in the files)
+  fixed pool, white : Spearman 0.80 (n=4)
+  fixed pool, full  : Spearman 0.60 (n=4)
+  free  pool, greedy: Spearman 1.00 (n=3)
+  free  pool, white : Spearman 1.00 (n=3)
+  free  pool, full  : Spearman 1.00 (n=3)
+  fixed pool: best three within 5.2 J, worst three within 7.4 J, white-box error 1.1 to 14.8 J
+
+SECTION 4.8  idle power, fixed durations, mechanical energy
+  idle power 32.6 to 39.3 W, mean 35.2, above 32.6 W in 40 runs, correlation with motor temperature -0.52 (26 to 36 C)
+  idle energy above the constant: median 20 J, mean 22 J, maximum 53 J
+  duration spread within a fixed pool: 1.0 to 3.2 %
+  mechanical energy: measured 41 J, predicted 59 J, ratio 0.69, 1 negative estimate
+  measured motion window shorter than planned by 0.3 s, which is 9 J at 32.6 W

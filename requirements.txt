@@ -1,0 +1,12 @@
+# Versions used for the published results (Python 3.10, Ubuntu 22.04)
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+torch==2.6.0
+pin==4.0.0
+matplotlib==3.10.9
+
+# Only for the scripts that move the robot (record_*.py, run_lab_session.py):
+#   ROS2 Humble with the ros2_kortex driver (rclpy, trajectory_msgs, sensor_msgs)
+#   Kinova Kortex Python API (kortex_api 2.5.0 with protobuf 3.20.3), from Kinova

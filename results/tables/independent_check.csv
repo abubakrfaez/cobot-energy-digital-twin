@@ -1,0 +1,38 @@
+part,quantity,values,largest_difference,allowed,agrees
+1,work of the joint torques against the change of kinetic and potential energy (J),1,1.27e-06,0.0001,yes
+1,"torque RMSE before and after calibration, overall and per joint (N.m)",16,6.3e-11,1e-09,yes
+2,bound 10 %: 7 masses (kg) and 14 friction coefficients,21,1.59e-08,5e-05,yes
+2,bound 10 %: torque RMSE (N.m) and number of masses at the bound,2,3.02e-11,1e-06,yes
+2,bound 15 %: 7 masses (kg) and 14 friction coefficients,21,1.27e-05,5e-05,yes
+2,bound 15 %: torque RMSE (N.m) and number of masses at the bound,2,5.73e-11,1e-06,yes
+2,bound 20 %: 7 masses (kg) and 14 friction coefficients,21,5.9e-09,5e-05,yes
+2,bound 20 %: torque RMSE (N.m) and number of masses at the bound,2,3.14e-12,1e-06,yes
+2,bound 30 %: 7 masses (kg) and 14 friction coefficients,21,4.35e-09,5e-05,yes
+2,bound 30 %: torque RMSE (N.m) and number of masses at the bound,2,5.66e-12,1e-06,yes
+3,"325 recordings x 55 columns, difference relative to the column mean",17875,3.64e-13,1e-08,yes
+3,residual of each recording (J),325,4.75e-12,1e-06,yes
+4,"time-only, white-box and full prediction stored with the plans (J)",180,3.03e-06,0.001,yes
+4,the same predictions in the manifest written before the session (J),180,4.97e-05,0.001,yes
+4,rows of the manifest with the name of the plan,1,0,0,yes
+5,measured energy (J),41,5.68e-14,1e-06,yes
+5,"duration (s), idle power (W) and motor temperature",123,7.11e-15,1e-06,yes
+5,recordings whose nearest plan has the name of the file,1,0,0,yes
+5,the ten T6 recordings: index of the plan,10,0,0,yes
+6,"Section 4.2, pairs ordered correctly",1,0,0,yes
+6,"Section 4.2, distinct pairs",1,0,0,yes
+6,"Section 4.2, fixed-time gap, white-box: mean, min, max (J)",3,0.44,0.5,yes
+6,"Section 4.2, free-time gap, white-box: mean, min, max (J)",3,0.203,0.5,yes
+6,"Section 4.3, mean absolute error: fixed white-box and full, free white-box, full and time-only (%)",5,0.475,0.5,yes
+6,"Section 4.3, mean over-prediction of white-box and full model (J)",2,0.396,0.5,yes
+6,"Section 4.3, runs that are over-predicted",2,0,0,yes
+6,"Section 4.3, trajectories improved by the residual, fixed and free",4,0,0,yes
+6,"Section 4.4, idle share, own idle power and 32.6 W, fixed and free (%)",4,0.331,0.5,yes
+6,"Section 4.5, energy range: fixed mean, min, max, free mean, min, max (%)",6,0.367,0.5,yes
+6,"Section 4.5, T1: white-box against time-only (J, s, J, s, %)",5,0.353,0.5,yes
+6,"Section 4.8, idle power: min, max, mean (W)",3,0.252,0.5,yes
+6,"Section 4.8, runs with more idle power than 32.6 W",1,0,0,yes
+6,"Section 4.8, idle energy above the constant: median, mean, max (J)",3,0.328,0.5,yes
+6,"Section 4.8, mechanical energy: measured, predicted (J), ratio",3,0.346,0.5,yes
+7,"plans above a limit, forwards and backwards",2,0,0,yes
+8,the constant of 32.6 W against the samples it comes from (W),1,0.0358,0.05,yes
+8,"Table K.1, mean power of idle_close, idle_mid and idle_open (W)",3,0.00295,0.005,yes

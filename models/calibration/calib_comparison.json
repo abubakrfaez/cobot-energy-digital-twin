@@ -1,0 +1,517 @@
+{
+  "baseline_val_rmse": 1.2524933376123137,
+  "n_calib_files": 29,
+  "calib_files": [
+    "calib_traj_1.csv",
+    "calib_traj_2.csv",
+    "calib_traj_3.csv",
+    "calib_traj_4.csv",
+    "calib_traj_5.csv",
+    "calib_traj_6.csv",
+    "calib_traj_7.csv",
+    "calib_traj_8.csv",
+    "calib_traj_9.csv",
+    "calib_traj_10.csv",
+    "calib_traj_11.csv",
+    "calib_traj_12.csv",
+    "calib_traj_13.csv",
+    "calib_traj_14.csv",
+    "calib_traj_15.csv",
+    "calib_traj_16.csv",
+    "calib_traj_17.csv",
+    "calib_traj_18.csv",
+    "calib_traj_19.csv",
+    "calib_traj_20.csv",
+    "medium_traj_1.csv",
+    "medium_traj_2.csv",
+    "medium_traj_3.csv",
+    "medium_traj_4.csv",
+    "medium_traj_5.csv",
+    "medium_traj_6.csv",
+    "medium_traj_7.csv",
+    "fast_traj_1.csv",
+    "fast_traj_2.csv"
+  ],
+  "runs": [
+    {
+      "bound_pct": 10,
+      "rmse_train": 0.7339922291821926,
+      "rmse_validation": 0.7148296808136588,
+      "masses_hit_bound": 7,
+      "time_sec": 1575.6058111190796,
+      "opt_status": 2,
+      "n_calib_files": 29,
+      "calib_files": [
+        "calib_traj_1.csv",
+        "calib_traj_2.csv",
+        "calib_traj_3.csv",
+        "calib_traj_4.csv",
+        "calib_traj_5.csv",
+        "calib_traj_6.csv",
+        "calib_traj_7.csv",
+        "calib_traj_8.csv",
+        "calib_traj_9.csv",
+        "calib_traj_10.csv",
+        "calib_traj_11.csv",
+        "calib_traj_12.csv",
+        "calib_traj_13.csv",
+        "calib_traj_14.csv",
+        "calib_traj_15.csv",
+        "calib_traj_16.csv",
+        "calib_traj_17.csv",
+        "calib_traj_18.csv",
+        "calib_traj_19.csv",
+        "calib_traj_20.csv",
+        "medium_traj_1.csv",
+        "medium_traj_2.csv",
+        "medium_traj_3.csv",
+        "medium_traj_4.csv",
+        "medium_traj_5.csv",
+        "medium_traj_6.csv",
+        "medium_traj_7.csv",
+        "fast_traj_1.csv",
+        "fast_traj_2.csv"
+      ],
+      "arrays": {
+        "mass": [
+          1.2395700000000003,
+          1.0472400000000002,
+          1.0472400000000002,
+          0.8371800000000001,
+          0.6102900000000001,
+          0.6102900000000001,
+          1.4392817730000005
+        ],
+        "Fv": [
+          0.3316154889728095,
+          0.2367531244664494,
+          0.2026405833398807,
+          4.377461802786267e-10,
+          0.5260201277178927,
+          0.6600921277894125,
+          0.30361252692905444
+        ],
+        "Fc": [
+          0.31885999530591713,
+          0.18248537327437792,
+          0.2544161276737699,
+          0.16083763346831687,
+          0.16002636039483628,
+          0.20867008110805949,
+          0.16404979272433443
+        ]
+      },
+      "joints": [
+        {
+          "joint_id": 1,
+          "link_name": "gen3_shoulder_link",
+          "mass": 1.2395700000000003,
+          "Fv": 0.3316154889728095,
+          "Fc": 0.31885999530591713
+        },
+        {
+          "joint_id": 2,
+          "link_name": "gen3_half_arm_1_link",
+          "mass": 1.0472400000000002,
+          "Fv": 0.2367531244664494,
+          "Fc": 0.18248537327437792
+        },
+        {
+          "joint_id": 3,
+          "link_name": "gen3_half_arm_2_link",
+          "mass": 1.0472400000000002,
+          "Fv": 0.2026405833398807,
+          "Fc": 0.2544161276737699
+        },
+        {
+          "joint_id": 4,
+          "link_name": "gen3_forearm_link",
+          "mass": 0.8371800000000001,
+          "Fv": 4.377461802786267e-10,
+          "Fc": 0.16083763346831687
+        },
+        {
+          "joint_id": 5,
+          "link_name": "gen3_spherical_wrist_1_link",
+          "mass": 0.6102900000000001,
+          "Fv": 0.5260201277178927,
+          "Fc": 0.16002636039483628
+        },
+        {
+          "joint_id": 6,
+          "link_name": "gen3_spherical_wrist_2_link",
+          "mass": 0.6102900000000001,
+          "Fv": 0.6600921277894125,
+          "Fc": 0.20867008110805949
+        },
+        {
+          "joint_id": 7,
+          "link_name": "gen3_bracelet_link",
+          "mass": 1.4392817730000005,
+          "Fv": 0.30361252692905444,
+          "Fc": 0.16404979272433443
+        }
+      ]
+    },
+    {
+      "bound_pct": 15,
+      "rmse_train": 0.5789664415112201,
+      "rmse_validation": 0.5584672322689438,
+      "masses_hit_bound": 6,
+      "time_sec": 2078.325523853302,
+      "opt_status": 2,
+      "n_calib_files": 29,
+      "calib_files": [
+        "calib_traj_1.csv",
+        "calib_traj_2.csv",
+        "calib_traj_3.csv",
+        "calib_traj_4.csv",
+        "calib_traj_5.csv",
+        "calib_traj_6.csv",
+        "calib_traj_7.csv",
+        "calib_traj_8.csv",
+        "calib_traj_9.csv",
+        "calib_traj_10.csv",
+        "calib_traj_11.csv",
+        "calib_traj_12.csv",
+        "calib_traj_13.csv",
+        "calib_traj_14.csv",
+        "calib_traj_15.csv",
+        "calib_traj_16.csv",
+        "calib_traj_17.csv",
+        "calib_traj_18.csv",
+        "calib_traj_19.csv",
+        "calib_traj_20.csv",
+        "medium_traj_1.csv",
+        "medium_traj_2.csv",
+        "medium_traj_3.csv",
+        "medium_traj_4.csv",
+        "medium_traj_5.csv",
+        "medium_traj_6.csv",
+        "medium_traj_7.csv",
+        "fast_traj_1.csv",
+        "fast_traj_2.csv"
+      ],
+      "arrays": {
+        "mass": [
+          1.5838949999999996,
+          1.078913335442441,
+          0.98906,
+          0.7906700000000001,
+          0.5763850000000001,
+          0.5763850000000001,
+          1.3593216745000003
+        ],
+        "Fv": [
+          0.33201400655143215,
+          0.2504774662015968,
+          0.19754726307132653,
+          1.271785493321467e-05,
+          0.5255752696511062,
+          0.616769152842117,
+          0.30368726396394846
+        ],
+        "Fc": [
+          0.31888780601039884,
+          0.18580291003489177,
+          0.25374811069778436,
+          0.1447068383010824,
+          0.1602601479026973,
+          0.2125840550829454,
+          0.16404815492380287
+        ]
+      },
+      "joints": [
+        {
+          "joint_id": 1,
+          "link_name": "gen3_shoulder_link",
+          "mass": 1.5838949999999996,
+          "Fv": 0.33201400655143215,
+          "Fc": 0.31888780601039884
+        },
+        {
+          "joint_id": 2,
+          "link_name": "gen3_half_arm_1_link",
+          "mass": 1.078913335442441,
+          "Fv": 0.2504774662015968,
+          "Fc": 0.18580291003489177
+        },
+        {
+          "joint_id": 3,
+          "link_name": "gen3_half_arm_2_link",
+          "mass": 0.98906,
+          "Fv": 0.19754726307132653,
+          "Fc": 0.25374811069778436
+        },
+        {
+          "joint_id": 4,
+          "link_name": "gen3_forearm_link",
+          "mass": 0.7906700000000001,
+          "Fv": 1.271785493321467e-05,
+          "Fc": 0.1447068383010824
+        },
+        {
+          "joint_id": 5,
+          "link_name": "gen3_spherical_wrist_1_link",
+          "mass": 0.5763850000000001,
+          "Fv": 0.5255752696511062,
+          "Fc": 0.1602601479026973
+        },
+        {
+          "joint_id": 6,
+          "link_name": "gen3_spherical_wrist_2_link",
+          "mass": 0.5763850000000001,
+          "Fv": 0.616769152842117,
+          "Fc": 0.2125840550829454
+        },
+        {
+          "joint_id": 7,
+          "link_name": "gen3_bracelet_link",
+          "mass": 1.3593216745000003,
+          "Fv": 0.30368726396394846,
+          "Fc": 0.16404815492380287
+        }
+      ]
+    },
+    {
+      "bound_pct": 20,
+      "rmse_train": 0.5380347474576487,
+      "rmse_validation": 0.5299286195450943,
+      "masses_hit_bound": 5,
+      "time_sec": 2109.9935896396637,
+      "opt_status": 2,
+      "n_calib_files": 29,
+      "calib_files": [
+        "calib_traj_1.csv",
+        "calib_traj_2.csv",
+        "calib_traj_3.csv",
+        "calib_traj_4.csv",
+        "calib_traj_5.csv",
+        "calib_traj_6.csv",
+        "calib_traj_7.csv",
+        "calib_traj_8.csv",
+        "calib_traj_9.csv",
+        "calib_traj_10.csv",
+        "calib_traj_11.csv",
+        "calib_traj_12.csv",
+        "calib_traj_13.csv",
+        "calib_traj_14.csv",
+        "calib_traj_15.csv",
+        "calib_traj_16.csv",
+        "calib_traj_17.csv",
+        "calib_traj_18.csv",
+        "calib_traj_19.csv",
+        "calib_traj_20.csv",
+        "medium_traj_1.csv",
+        "medium_traj_2.csv",
+        "medium_traj_3.csv",
+        "medium_traj_4.csv",
+        "medium_traj_5.csv",
+        "medium_traj_6.csv",
+        "medium_traj_7.csv",
+        "fast_traj_1.csv",
+        "fast_traj_2.csv"
+      ],
+      "arrays": {
+        "mass": [
+          1.6527599999998732,
+          1.3210547239490371,
+          0.930880000102412,
+          0.9975451390539923,
+          0.542480000049398,
+          0.5424800000014912,
+          1.279361576001074
+        ],
+        "Fv": [
+          0.33299301966651135,
+          0.2334867139303209,
+          0.19336119036711666,
+          0.057293121080312724,
+          0.5251304042191377,
+          0.5734461753343773,
+          0.30376200104590295
+        ],
+        "Fc": [
+          0.3188822871101823,
+          0.1943296702609527,
+          0.25247157006502413,
+          0.13036070069429206,
+          0.16049393577014967,
+          0.2164980291880858,
+          0.16404651712076496
+        ]
+      },
+      "joints": [
+        {
+          "joint_id": 1,
+          "link_name": "gen3_shoulder_link",
+          "mass": 1.6527599999998732,
+          "Fv": 0.33299301966651135,
+          "Fc": 0.3188822871101823
+        },
+        {
+          "joint_id": 2,
+          "link_name": "gen3_half_arm_1_link",
+          "mass": 1.3210547239490371,
+          "Fv": 0.2334867139303209,
+          "Fc": 0.1943296702609527
+        },
+        {
+          "joint_id": 3,
+          "link_name": "gen3_half_arm_2_link",
+          "mass": 0.930880000102412,
+          "Fv": 0.19336119036711666,
+          "Fc": 0.25247157006502413
+        },
+        {
+          "joint_id": 4,
+          "link_name": "gen3_forearm_link",
+          "mass": 0.9975451390539923,
+          "Fv": 0.057293121080312724,
+          "Fc": 0.13036070069429206
+        },
+        {
+          "joint_id": 5,
+          "link_name": "gen3_spherical_wrist_1_link",
+          "mass": 0.542480000049398,
+          "Fv": 0.5251304042191377,
+          "Fc": 0.16049393577014967
+        },
+        {
+          "joint_id": 6,
+          "link_name": "gen3_spherical_wrist_2_link",
+          "mass": 0.5424800000014912,
+          "Fv": 0.5734461753343773,
+          "Fc": 0.2164980291880858
+        },
+        {
+          "joint_id": 7,
+          "link_name": "gen3_bracelet_link",
+          "mass": 1.279361576001074,
+          "Fv": 0.30376200104590295,
+          "Fc": 0.16404651712076496
+        }
+      ]
+    },
+    {
+      "bound_pct": 30,
+      "rmse_train": 0.5253657517166418,
+      "rmse_validation": 0.5131064483432721,
+      "masses_hit_bound": 5,
+      "time_sec": 2718.539533853531,
+      "opt_status": 2,
+      "n_calib_files": 29,
+      "calib_files": [
+        "calib_traj_1.csv",
+        "calib_traj_2.csv",
+        "calib_traj_3.csv",
+        "calib_traj_4.csv",
+        "calib_traj_5.csv",
+        "calib_traj_6.csv",
+        "calib_traj_7.csv",
+        "calib_traj_8.csv",
+        "calib_traj_9.csv",
+        "calib_traj_10.csv",
+        "calib_traj_11.csv",
+        "calib_traj_12.csv",
+        "calib_traj_13.csv",
+        "calib_traj_14.csv",
+        "calib_traj_15.csv",
+        "calib_traj_16.csv",
+        "calib_traj_17.csv",
+        "calib_traj_18.csv",
+        "calib_traj_19.csv",
+        "calib_traj_20.csv",
+        "medium_traj_1.csv",
+        "medium_traj_2.csv",
+        "medium_traj_3.csv",
+        "medium_traj_4.csv",
+        "medium_traj_5.csv",
+        "medium_traj_6.csv",
+        "medium_traj_7.csv",
+        "fast_traj_1.csv",
+        "fast_traj_2.csv"
+      ],
+      "arrays": {
+        "mass": [
+          1.7904899999999997,
+          0.81452,
+          0.81452,
+          1.1851226760836684,
+          0.8458766289501752,
+          0.47467000000000004,
+          1.1194413793120699
+        ],
+        "Fv": [
+          0.3340501276879851,
+          0.24065636291981143,
+          0.21014143386201922,
+          0.11844430345512778,
+          0.5117319571061056,
+          0.48680022286128866,
+          0.3039114749021964
+        ],
+        "Fc": [
+          0.3188927680451354,
+          0.19461775696451028,
+          0.24936399754571892,
+          0.12530463876056297,
+          0.16149539494871856,
+          0.22432597726313255,
+          0.16404324153106417
+        ]
+      },
+      "joints": [
+        {
+          "joint_id": 1,
+          "link_name": "gen3_shoulder_link",
+          "mass": 1.7904899999999997,
+          "Fv": 0.3340501276879851,
+          "Fc": 0.3188927680451354
+        },
+        {
+          "joint_id": 2,
+          "link_name": "gen3_half_arm_1_link",
+          "mass": 0.81452,
+          "Fv": 0.24065636291981143,
+          "Fc": 0.19461775696451028
+        },
+        {
+          "joint_id": 3,
+          "link_name": "gen3_half_arm_2_link",
+          "mass": 0.81452,
+          "Fv": 0.21014143386201922,
+          "Fc": 0.24936399754571892
+        },
+        {
+          "joint_id": 4,
+          "link_name": "gen3_forearm_link",
+          "mass": 1.1851226760836684,
+          "Fv": 0.11844430345512778,
+          "Fc": 0.12530463876056297
+        },
+        {
+          "joint_id": 5,
+          "link_name": "gen3_spherical_wrist_1_link",
+          "mass": 0.8458766289501752,
+          "Fv": 0.5117319571061056,
+          "Fc": 0.16149539494871856
+        },
+        {
+          "joint_id": 6,
+          "link_name": "gen3_spherical_wrist_2_link",
+          "mass": 0.47467000000000004,
+          "Fv": 0.48680022286128866,
+          "Fc": 0.22432597726313255
+        },
+        {
+          "joint_id": 7,
+          "link_name": "gen3_bracelet_link",
+          "mass": 1.1194413793120699,
+          "Fv": 0.3039114749021964,
+          "Fc": 0.16404324153106417
+        }
+      ]
+    }
+  ]
+}
